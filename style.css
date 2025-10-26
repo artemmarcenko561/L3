@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+ul{
+    list-style: none;
+}
+body{
+    background-color: rgb(232, 246, 219);
+}
+header{
+    background-color: blue;
+    padding: 10px 0;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.gallery-list{
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: center;
+   gap: 15px;
+}
+.gallery-item{
+    display: block;
+     width: 450px;
+}
+.link{
+    background-color: yellow;
+    padding: 10px;
+    border-radius: 3px;
+    color: black;
+}
